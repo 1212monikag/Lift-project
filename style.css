@@ -1,0 +1,166 @@
+body{
+    margin:0;
+    font-family:Arial;
+    background:#f4f7fb;
+}
+
+nav{
+    background:#0b1f3a;
+    color:white;
+    padding:15px 30px;
+    display:flex;
+    justify-content:space-between;
+}
+
+nav a{
+    color:white;
+    margin-left:20px;
+    text-decoration:none;
+}
+
+.card{
+    width:350px;
+    margin:80px auto;
+    background:white;
+    padding:30px;
+    border-radius:12px;
+    box-shadow:0 8px 25px rgba(0,0,0,0.08);
+}
+
+input{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    background:#d4af37;
+    border:none;
+    cursor:pointer;
+}
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#f4f7fb;
+}
+
+nav{
+    background:#0b1f3a;
+    padding:15px 30px;
+}
+
+nav a{
+    color:white;
+    margin-right:20px;
+    text-decoration:none;
+}
+
+.hero{
+    background:url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab') center/cover;
+    height:500px;
+    position:relative;
+}
+
+.overlay{
+    background:rgba(0,0,0,0.55);
+    height:100%;
+    color:white;
+    text-align:center;
+    padding-top:140px;
+}
+
+.overlay h1{
+    font-size:42px;
+}
+
+.search-box input{
+    padding:14px;
+    width:320px;
+    border:none;
+}
+
+.search-box button{
+    padding:14px 20px;
+    background:#d4af37;
+    border:none;
+}
+
+.stats{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    padding:50px;
+}
+
+.box{
+    background:white;
+    padding:25px;
+    width:200px;
+    text-align:center;
+    border-radius:12px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+}
+
+.cities{
+    text-align:center;
+    padding:40px;
+}
+
+.city-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:15px;
+    max-width:700px;
+    margin:auto;
+}
+
+.city-grid div{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+}
+
+.sources{
+    background:#0b1f3a;
+    color:white;
+    text-align:center;
+    padding:40px;
+}
+.results-page{
+max-width:1000px;
+margin:auto;
+padding:30px;
+}
+
+.result-card{
+background:white;
+padding:22px;
+margin-bottom:18px;
+border-radius:14px;
+box-shadow:0 8px 18px rgba(0,0,0,.08);
+}
+
+.top-row{
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.badge{
+background:#0b1f3a;
+color:white;
+padding:6px 12px;
+border-radius:20px;
+font-size:14px;
+}
+
+.view-btn{
+padding:10px 16px;
+border:none;
+background:#d4af37;
+cursor:pointer;
+border-radius:8px;
+margin-top:10px;
+}

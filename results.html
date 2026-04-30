@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Search Results</title>
+
+<link rel="stylesheet" href="/static/css/style.css">
+
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <div class="logo">Lift Contractor Portal</div>
+
+    <div class="nav-links">
+        <a href="/">Home</a>
+        <a href="/login">Login</a>
+        <a href="/register">Register</a>
+    </div>
+</nav>
+
+<!-- SEARCH HEADER -->
+<div class="results-page">
+
+<div class="search-header">
+    <h1>Results for "{{ keyword }}"</h1>
+    <p>{{ total }} contractors found</p>
+</div>
+
+<!-- RESULTS -->
+{% for row in rows %}
+<div class="result-card">
+
+    <div class="top-row">
+        <h2>{{ row.name }}</h2>
+        <span class="badge">{{ row.source }}</span>
+    </div>
+
+    <div class="details-grid">
+        <p><b>City:</b> {{ row.city }}</p>
+        <p><b>Area:</b> {{ row.area }}</p>
+        <p><b>Distance:</b> {{ row.distance }}</p>
+        <p><b>Phone:</b> {{ row.phone }}</p>
+        <p><b>Category:</b> {{ row.category }}</p>
+    </div>
+
+    <div class="button-row">
+        <button class="view-btn">View Details</button>
+        <button class="save-btn">Save</button>
+    </div>
+
+</div>
+{% endfor %}
+
+{% if total == 0 %}
+<div class="no-result">
+    <h2>No contractors found</h2>
+    <p>Try another city or keyword.</p>
+</div>
+{% endif %}
+
+</div>
+
+</body>
+</html>

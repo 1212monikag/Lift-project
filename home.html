@@ -1,0 +1,51 @@
+<h1>Welcome to Lift Contractor Portal</h1>
+
+{% extends 'base.html' %}
+
+{% block content %}
+
+<section class="hero">
+    <div class="overlay">
+        <h1>India’s Lift Contractor Discovery Platform</h1>
+        <p>Find subcontractors across cities, localities and nearby regions.</p>
+
+        <form action="/search" method="get" class="search-box">
+<input type="text" name="keyword" placeholder="Search city, area, contractor">
+<button type="submit">Search</button>
+</form>
+    </div>
+</section>
+
+<section class="stats">
+    <div class="box">
+        <h2>210+</h2>
+        <p>Cities Covered</p>
+    </div>
+    <div class="box">
+        <h2>12,500+</h2>
+        <p>Contractors</p>
+    </div>
+    <div class="box">
+        <h2>Daily</h2>
+        <p>Live Updates</p>
+    </div>
+</section>
+
+<section class="cities">
+    <h2>Popular Cities</h2>
+    <div class="city-grid">
+        <div>Chennai</div>
+        <div>Bangalore</div>
+        <div>Mumbai</div>
+        <div>Hyderabad</div>
+        <div>Pune</div>
+        <div>Delhi</div>
+    </div>
+</section>
+
+<section class="sources">
+    <h2>Integrated Sources</h2>
+    <p>IndiaMART • Sulekha • Justdial • TradeIndia • More</p>
+</section>
+
+{% endblock %}
